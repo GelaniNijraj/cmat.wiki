@@ -8,10 +8,7 @@
 * [`cmat_get`](#cmat_get) - Get value from the matrix
 
 
-
-
 ***
-
 
 
 ## cmat_malloc
@@ -26,7 +23,7 @@
 
 **Syntax** : `MATRIX *cmat_malloc_shape(MATRIX *m);`
 
-**Description** :
+**Description** : Allocates memory for a matrix with the same size as the matrix `m` and returns the pointer to the `MATRIX` structure.
 
 ***
 
@@ -34,30 +31,30 @@
 
 **Syntax** : `MATRIX *cmat_from_file(int rows, int cols, const char *file);`
 
-**Description** :
+**Description** : Loads a matrix of `rows`x`cols` from previously saved file `file`. Returns the pointer to the newly loaded `MATRIX`.
 
 ***
 
 ## cmat_free
 
-**Syntax** : `void cmat_free(MATRIX *);`
+**Syntax** : `void cmat_free(MATRIX *m);`
 
-**Description** :
+**Description** : Frees the memory allocated to the matrix pointed by `m`.
 
 ***
 
 ## cmat_set
 
-**Syntax** : `int cmat_set(MATRIX *, int, int, double);`
+**Syntax** : `int cmat_set(MATRIX *m, int row, int col, double val);`
 
-**Description** :
+**Description** : Sets the value `val` at `row`x`col` in the matrix pointed by `m`.
 
 ***
 
 ## cmat_get
 
-**Syntax** : `double cmat_get(MATRIX *, int, int);`
+**Syntax** : `double cmat_get(MATRIX *m, int row, int col);`
 
-**Description** :
+**Description** : Returns the value stored at `row`x`col` in the matrix pointed by `m`.
 
 ***
