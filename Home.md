@@ -1,1 +1,3 @@
-Welcome to the cmat wiki!
+Welcome to the cmat wiki! You can find various functions and their usage from pages listed below.
+
+### [Basic Functions](Basic-Functions)
