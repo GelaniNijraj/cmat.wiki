@@ -1,11 +1,11 @@
 # List of functions
 
-* [`cmat_malloc`](cmat_malloc) - Allocate memory for a matrix
-* [`cmat_malloc_shape`](cmat_malloc_shape) - Allocate memory for a matrix
-* [`cmat_from_file`](cmat_from_file) - Create a matrix from file
-* [`cmat_free`](cmat_free) - Free the memory allocated by the matrix
-* [`cmat_set`](cmat_set) - Set value in the matrix
-* [`cmat_get`](cmat_get) - Get value from the matrix
+* [`cmat_malloc`](#cmat_malloc) - Allocate memory for a matrix
+* [`cmat_malloc_shape`](#cmat_malloc_shape) - Allocate memory for a matrix
+* [`cmat_from_file`](#cmat_from_file) - Create a matrix from file
+* [`cmat_free`](#cmat_free) - Free the memory allocated by the matrix
+* [`cmat_set`](#cmat_set) - Set value in the matrix
+* [`cmat_get`](#cmat_get) - Get value from the matrix
 
 
 
